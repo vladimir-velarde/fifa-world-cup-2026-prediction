@@ -1,0 +1,37 @@
+# FIFA World Cup 2026: Predictive Analytics and Tournament Simulation
+
+This project analyses historical international football results, compares machine-learning models for match outcomes, and uses Monte Carlo simulation to explore possible World Cup tournament scenarios. It was developed as a Higher Diploma capstone beginning in September 2025.
+
+## Project contents
+
+- `world_cup_2026_analysis.ipynb` — exploratory analysis, feature engineering, model evaluation, and tournament simulation.
+- `world_cup_2026_portfolio_report.docx` — project report.
+- `world_cup_2026_presentation.pptx` — presentation slides.
+- `all_matches.csv` — historical international match results.
+- `data_sources.md` — dataset source and attribution.
+- `requirements.txt` — Python dependencies.
+- `figures/model_comparison.png` — comparison of model accuracy and weighted F1.
+
+## Model results
+
+| Model | Accuracy | Weighted F1 |
+|---|---:|---:|
+| Logistic Regression | 63.08% | 63.36% |
+| Random Forest | 61.95% | 62.40% |
+| Gradient Boosting | 65.28% | 58.29% |
+
+The evaluation uses a chronological 80/20 holdout, with the test period beginning after 15 November 2017. Logistic Regression was selected by weighted F1. Draws were harder to predict than home or away wins.
+
+## Method
+
+The analysis builds team-history features in chronological order, using only information available before each match. It compares Logistic Regression, Random Forest, and Gradient Boosting. Random Forest hyperparameters are tuned using `TimeSeriesSplit`.
+
+The tournament simulation runs 300 scenarios. It uses simplified group tie-break and knockout bracket rules, so its probabilities are exploratory and should not be interpreted as calibrated forecasts.
+
+## Running the analysis
+
+Use Python 3.10 or later. Install dependencies with `pip install -r requirements.txt`, then open `world_cup_2026_analysis.ipynb`. Place `all_matches.csv` in the same folder.
+
+## Data source
+
+The match dataset is marked **CC0: Public Domain** on Kaggle. Source details and attribution are in `data_sources.md`.
