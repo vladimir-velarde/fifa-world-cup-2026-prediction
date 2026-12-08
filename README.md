@@ -5,13 +5,11 @@ This project analyses historical international football results, compares machin
 ## Project contents
 
 - `world_cup_2026_analysis.ipynb` — exploratory analysis, feature engineering, model evaluation, and tournament simulation.
-- `world_cup_2026_portfolio_report.docx` — concise project overview.
-- `world_cup_2026_detailed_portfolio_report.docx` — full-length report with detailed methodology, results, discussion, and glossary.
-- `world_cup_2026_presentation.pptx` — presentation slides.
-- `all_matches.csv` — historical international match results.
-- `data_sources.md` — dataset source and attribution.
+- `world_cup_2026_detailed_portfolio_report.docx` — detailed portfolio report with methodology, results, discussion, and glossary.
+- `all_matches.csv` — historical international match results used by the notebook.
+- `data_sources.md` — dataset source and attribution notes.
 - `requirements.txt` — Python dependencies.
-- `figures/model_comparison.png` — comparison of model accuracy and weighted F1.
+- `model_comparison.png` — comparison of model accuracy and weighted F1.
 
 ## Model results
 
@@ -25,9 +23,9 @@ The evaluation uses a chronological 80/20 holdout, with the test period beginnin
 
 ## Method
 
-The analysis builds team-history features in chronological order, using only information available before each match. It compares Logistic Regression, Random Forest, and Gradient Boosting. Random Forest hyperparameters are tuned using `TimeSeriesSplit`.
+The analysis builds team-history features in chronological order, using only information available before each match. It compares Logistic Regression, Random Forest, and Gradient Boosting. Random Forest hyperparameters are tuned using `TimeSeriesSplit` on the training data.
 
-The tournament simulation runs 300 scenarios. It uses simplified group tie-break and knockout bracket rules, so its probabilities are exploratory and should not be interpreted as calibrated forecasts.
+The tournament simulation runs 300 scenarios. It uses simplified group tie-break and knockout bracket rules, so its results are exploratory and should not be interpreted as calibrated forecasts.
 
 ## Running the analysis
 
