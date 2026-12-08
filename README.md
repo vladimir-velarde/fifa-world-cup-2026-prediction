@@ -5,6 +5,7 @@ This project analyses historical international football results, compares machin
 ## Project contents
 
 - `world_cup_2026_analysis.ipynb` — exploratory analysis, feature engineering, model evaluation, and tournament simulation.
+- `world_cup_2026_portfolio_report.docx` — concise one-page overview of the project and headline findings.
 - `world_cup_2026_detailed_portfolio_report.docx` — detailed portfolio report with methodology, results, discussion, and glossary.
 - `all_matches.csv` — historical international match results used by the notebook.
 - `data_sources.md` — dataset source and attribution notes.
