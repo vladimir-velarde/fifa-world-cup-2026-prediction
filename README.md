@@ -1,11 +1,12 @@
 # FIFA World Cup 2026: Predictive Analytics and Tournament Simulation
 
-This project analyses historical international football results, compares machine-learning models for match outcomes, and uses Monte Carlo simulation to explore possible World Cup tournament scenarios. It was developed as a Higher Diploma capstone beginning in September 2025.
+This project analyses historical international football results, compares machine-learning models for match outcomes, and uses Monte Carlo simulation to explore possible World Cup tournament scenarios. The work developed over two semesters, beginning in September 2025.
 
 ## Project contents
 
 - `world_cup_2026_analysis.ipynb` — exploratory analysis, feature engineering, model evaluation, and tournament simulation.
-- `world_cup_2026_portfolio_report.docx` — project report.
+- `world_cup_2026_portfolio_report.docx` — concise project overview.
+- `world_cup_2026_detailed_portfolio_report.docx` — full-length report with detailed methodology, results, discussion, and glossary.
 - `world_cup_2026_presentation.pptx` — presentation slides.
 - `all_matches.csv` — historical international match results.
 - `data_sources.md` — dataset source and attribution.
@@ -20,7 +21,7 @@ This project analyses historical international football results, compares machin
 | Random Forest | 61.95% | 62.40% |
 | Gradient Boosting | 65.28% | 58.29% |
 
-The evaluation uses a chronological 80/20 holdout, with the test period beginning after 15 November 2017. Logistic Regression was selected by weighted F1. Draws were harder to predict than home or away wins.
+The evaluation uses a chronological 80/20 holdout, with the test period beginning after 15 November 2017. Logistic Regression was selected by weighted F1 on this same holdout, so its reported score may be optimistic. Draws were harder to predict than home or away wins.
 
 ## Method
 
